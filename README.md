@@ -13,7 +13,7 @@ Proyecto final de Deep Learning · Castillo Rojas Carlos René · Universidad Au
 
 ## Datos
 - **Original:** GRAZPEDWRI-DX (Universidad Médica de Graz). Nagy et al., *Scientific Data*, 2022. DOI: 10.1038/s41597-022-01328-z. Descarga: https://figshare.com/articles/dataset/GRAZPEDWRI-DX/14825193 (revisa su licencia antes de redistribuir).
-- **Versión usada en los experimentos:** PNG de 16 bits convertidos a JPEG de 8 bits (contraste por percentiles 1–99, calidad 95), con partición 70/15/15 por paciente (14,222 / 3,056 / 3,049 imágenes). Dataset de Kaggle: `[PON AQUÍ EL ENLACE DE TU DATASET fracturas-8bit, y hazlo público]`.
+- **Versión usada en los experimentos:** PNG de 16 bits convertidos a JPEG de 8 bits (contraste por percentiles 1–99, calidad 95), con partición 70/15/15 por paciente (14,222 / 3,056 / 3,049 imágenes). Dataset de Kaggle: 'https://www.kaggle.com/datasets/rencastillo/fracturas-8bit'.
 
 ## Contenido del repositorio
 ```
